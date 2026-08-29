@@ -1,1 +1,1 @@
-Welcome to the gestao-pequenos-negocios wiki!
+## Bem vindo a documentação do repositório!
